@@ -1,15 +1,17 @@
-# Teaching Samples: Louis McCallum
+I am an excellent interdisciplinary teacher
 
+If you are interested in my computer science / coding teaching look at
 
-| Element | Where to find it | What it shows |
-|---|---|---|
-| **Delivery context** | Class level `README.md` | The unit description, unit learning outcomes, class learning outcomes, timed lesson plan and further reading |
-| **Lecture** | Slides (`.pdf) and, where used, a notebook | The taught content |
-| **Lab** | The `*-lab/` folder | Runnable code, briefs and troubleshooting notes for hands-on work |
-| **Critical activity** | Seminar prompts, discussion tasks, screenings | Space to question the technology as well as use it |
+* Coding for Digital Media [Week 4](https://github.com/Louismac/teaching-sample/tree/main/Coding-for-Digital-Media-Week-4)
 
----
+* Legacies of British Slavery Analysis [notebook](https://github.com/Louismac/teaching-sample/blob/main/Data-Science-In-Creative-Industries-Week-1/legacies-of-british-slavery-notebook.ipynb)
 
-## Credits and third-party material
+If you are interested in how I teach critical approaches to data look at
 
-- **Legacies of British Slavery dataset:** UCL Centre for the Study of the Legacies of British Slavery, shared for teaching by Keith McClelland. The dataset itself is not redistributed here. The notebook keeps its outputs so it can be read on GitHub.
+* Data Science for Creative Industries [Week 1](https://github.com/Louismac/teaching-sample/tree/main/Data-Science-In-Creative-Industries-Week-1
+
+If you are interested in how I teach art making and AI look at 
+
+* Performing Data Week 2 - [Generative Text in Performance](https://github.com/Louismac/teaching-sample/tree/main/Performing-Data-Week-2)
+
+* Performing Data Week 5 - [Realtime Stable Diffusion](https://github.com/Louismac/teaching-sample/tree/main/Performing-Data-Week-5)
