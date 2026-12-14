@@ -1,4 +1,4 @@
-# Data Science In Creative Industries Week 1 - Creative Industry Data x Raw Data is an Oxymoron
+# Data Science For Creative Industries
 
 ← [Session overview](README.md) · [All teaching samples](../README.md)
 
