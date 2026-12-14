@@ -8,7 +8,7 @@ If you are interested in my computer science / coding teaching look at
 
 If you are interested in how I teach critical approaches to data look at
 
-* Data Science for Creative Industries [Week 1](https://github.com/Louismac/teaching-sample/tree/main/Data-Science-In-Creative-Industries-Week-1
+* Data Science for Creative Industries [Week 1](https://github.com/Louismac/teaching-sample/tree/main/Data-Science-In-Creative-Industries-Week-1)
 
 If you are interested in how I teach art making and AI look at 
 
