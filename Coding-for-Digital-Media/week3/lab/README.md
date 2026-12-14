@@ -2,13 +2,15 @@
 
 **Coding idea:** conditionals and state
 
+## Check out the code we saw in the lecture
+
 Run every example from the top folder of the repository, for example:
 
     python week3/week3-cut.py
 
 Quit with `q`.
 
-## Examples, in lecture order
+### Examples, in lecture order
 
 | File | What it shows |
 |---|---|
@@ -27,10 +29,14 @@ Quit with `q`.
 | `week3-gate.py` | A gate: cut on the volume |
 | `week3-sound-state.py` | Sound and state together |
 
-## Lab
+## Open Exercise
 
-- **Core:** A short edit of at least three shots, cut by time with `if`, `elif` and `else`, with one caption that appears and disappears.
-- **Stretch:** Add state: a dissolve, or a cut that the viewer triggers and that stays. Cut one moment on the sound.
-- **Open:** An interactive film where the viewer's mouse decides what is seen. Or a music video cut entirely on volume.
+- **Core:** Make a short edit of at least three shots, cut by time with `if`, `elif` and `else`, with one caption that appears and disappears.
 
-Pictures are in `media/` at the top of the repository. `c4dm.py` in this folder provides `load` and `load_folder`.
+- **Stretch:** Add state to your edit. This can be a dissolve, or a cut that the viewer triggers and that stays. This could even be triggered by sound!
+
+- **Open:** If you are getting comfortablr you can try an interactive film where the viewer's mouse decides what is seen. Or a music video cut entirely on volume.
+
+Pictures are in `media/` at the top of the repository. 
+
+`c4dm.py` in this folder provides `load` and `load_folder`.

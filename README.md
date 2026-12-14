@@ -8,6 +8,10 @@ If you are interested in my **computer science / coding** teaching look at
 
 * Legacies of British Slavery Analysis [notebook](Data-Science-For-Creative-Industries/week-1/legacies-of-british-slavery-notebook.ipynb)
 
+If you are interested in how I teach **applied machine learning** look at
+
+* Personalisation and Machine Learning [Week 6](Personalisation-and-Machine-Learning/week6/)
+
 If you are interested in how I teach **stasticial methods and data science** look at
 
 * Data Science for Creative Industries [Week 5](Data-Science-For-Creative-Industries/week-5)

@@ -2,13 +2,15 @@
 
 **Coding idea:** slicing and arrays
 
+## Check out the code we saw in the lecture
+
 Run every example from the top folder of the repository, for example:
 
     python week6/week6-waveform.py
 
 Quit with `q`. These examples need `librosa` as well as Dorothy.
 
-## Examples, in lecture order
+### Examples, in lecture order
 
 | File | What it shows |
 |---|---|
@@ -28,10 +30,10 @@ Quit with `q`. These examples need `librosa` as well as Dorothy.
 
 Helpers: `util.py` draws the bar and beat lines over the waveform. `fft.py` is an older spectrum sketch that uses a drawing call from a previous version of Dorothy and may not run; week 7 has the current version.
 
-## Lab
+## Open Exercise
 
-- **Core:** A 30-second collage on a blank tape from at least three sounds, using cut, paste and one edit.
-- **Stretch:** Cut on beats. Use a loop to place sounds in a rhythm. Add fades, a reverse and a speed change.
-- **Open:** A piece made from a single source sound. Or a collage that makes an argument through what it juxtaposes.
+- **Core:** Make a 30-second collage on a blank tape from at least three sounds, using cut, paste and one edit.
+- **Stretch:** Introduce some complexity either where you are pasting your sounds (e.g. try cutting on beats, or use a loop to place sounds in a rhythm) or manipulate your source sounds in code (you can add fades, a reverse or a speed change).
+- **Open:** Try to make whole piece from a single source sound!
 
 Sounds are in `week6/audio/`. `exercises/` has 10 short exercises with `ANSWERS.md`.
