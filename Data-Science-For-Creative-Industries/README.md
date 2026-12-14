@@ -1,7 +1,5 @@
 # Data Science For Creative Industries
 
-← [Session overview](README.md) · [All teaching samples](../README.md)
-
 
 ## Unit
 
