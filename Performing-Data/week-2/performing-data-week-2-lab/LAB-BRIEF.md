@@ -1,7 +1,5 @@
 # Example Briefs 
 
-← [Lab guide](README.md) · [Week 2 overview](../README.md)
-
 Pre-generate instructions / script and perform, or generate live during performance!
 
 ## Constrained Vocabulary 
