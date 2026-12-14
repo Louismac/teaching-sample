@@ -24,4 +24,4 @@ If you are interested in how I teach **art making and AI** look at
 
 * Performing Data Week 2 - [Generative Text in Performance](Performing-Data/week-2)
 
-* Performing Data Week 5 - [Realtime Stable Diffusion](Performing-Data/week-5)
+* Performing Data Week 5 - [Generative Visuals in Performance](Performing-Data/week-5)
