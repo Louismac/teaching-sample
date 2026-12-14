@@ -1,10 +1,12 @@
+# Exercises
+
+First look through the [example code](https://github.com/Louismac/teaching-sample/tree/main/Coding-for-Digital-Media-Week-4/coding-for-digital-media-week-4-lab/example-code), look at the different techniques for editing and manipulating audio described in the lecture. 
+
+If there is anything you don't understand, ask the person next to you. If you are both stuck, ask one of the tutors!
+
 # The Third Tape Recorder - Exploration
 
-![daphne](example-code/images/daphne.png)Daphne Oram, An Individual Note of Music, p.62
-
-To make our audio collages, we have been pasting into an ``existing audio file``, but there is
-
-**NO REASON WE HAVE TO DO THIS**
+To make our audio collages, we have been pasting into an ``existing audio file``, but there is no reason we have to do this.
 
 We can first make a blank canvas (a third tape recorder), and then paste into this. 
 
