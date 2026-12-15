@@ -29,7 +29,11 @@ Quit with `q`.
 | `week3-gate.py` | A gate: cut on the volume |
 | `week3-sound-state.py` | Sound and state together |
 
-## Open Exercise
+## Confirming Python concepts (Bottom up)
+
+`exercises/` has 5 short exercises with `ANSWERS.md`.
+
+## Open Exercise (Top Down)
 
 - **Core:** Make a short edit of at least three shots, cut by time with `if`, `elif` and `else`, with one caption that appears and disappears.
 
