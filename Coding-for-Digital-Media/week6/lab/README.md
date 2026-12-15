@@ -28,12 +28,16 @@ Quit with `q`. These examples need `librosa` as well as Dorothy.
 | `week6-paste-into-blank-rhythmic.py` | A blank tape with rhythm: place one drum hit at calculated beat positions in a loop |
 | `week6-beat-match.py` | Extension: stretch one loop so its tempo matches another |
 
-Helpers: `util.py` draws the bar and beat lines over the waveform. `fft.py` is an older spectrum sketch that uses a drawing call from a previous version of Dorothy and may not run; week 7 has the current version.
+Helpers: `util.py` draws the bar and beat lines over the waveform. 
 
-## Open Exercise
+## Confirming Python concepts (Bottom up)
 
-- **Core:** Make a 30-second collage on a blank tape from at least three sounds, using cut, paste and one edit.
+`exercises/` has 10 short exercises with `ANSWERS.md`.
+
+## Open Exercise (Top Down)
+
+- **Core:** Make a 30-second collage on a "blank tape" from at least three sounds, using cut, paste and one edit.
 - **Stretch:** Introduce some complexity either where you are pasting your sounds (e.g. try cutting on beats, or use a loop to place sounds in a rhythm) or manipulate your source sounds in code (you can add fades, a reverse or a speed change).
 - **Open:** Try to make whole piece from a single source sound!
 
-Sounds are in `week6/audio/`. `exercises/` has 10 short exercises with `ANSWERS.md`.
+Sounds are in `week6/audio/`. 
