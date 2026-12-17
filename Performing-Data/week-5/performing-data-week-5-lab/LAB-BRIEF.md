@@ -1,14 +1,11 @@
 # Lab: Performing with Diffusion Models
 
-← [Week 5 overview](../README.md) · [All teaching samples](../../README.md) · [SD Turbo tuning notes](sd_turbo_tuning_notes.md)
-
 **Dorothy + Stable Diffusion (img2img)**
 
 This lab takes the ideas from the lecture — denoise strength, prompt manipulation, structural control, feedback loops. By the end you'll have a working real-time-ish AI visual instrument running on your laptop, controlled by webcam, mouse, and audio.
 
 We'll use **Dorothy** for the draw loop, windowing, audio analysis, and interaction, and **Stable Diffusion Turbo** (via Hugging Face Diffusers) for fast(er) img2img generation on laptops and GPUs.
 
----
 
 ## Before you start 
 
@@ -36,7 +33,7 @@ device = get_device()   # auto: cuda / mps / cpu
 
 You only need to change this line if you want to force a specific device.
 
----
+
 ## Troubleshooting
 
 * **I cant see the webcam**
@@ -50,7 +47,7 @@ You only need to change this line if you want to force a specific device.
     ```
 * **Window not responsive to mouse or keyboard**
     * Sometimes to get the window in focus to accept input events you need to click away and bring something else into focus (e.g. VSCode), then click back to the window. You can tell what is in focus as the title of the window will not be greyed out and it will say "python" in the top left (where it tells you what program is currently being used)
----
+
 
 ## Activity 1 — A Dorothy webcam baseline 
 
@@ -65,7 +62,7 @@ You only need to change this line if you want to force a specific device.
 
 **Discuss:** Dorothy's `feedback` already does something the lecture talked about — frame-to-frame compounding. We're going to do the same thing but with a diffusion model in the middle.
 
----
+
 
 ## Activity 2 — Single-shot img2img 
 
@@ -79,7 +76,7 @@ Press **SPACE**, wait a second or two, see your face transformed.
 
 **Try:** edit the prompt and re-run. Try `"a charcoal sketch"`, `"underwater photograph, bioluminescent"`, `"renaissance fresco"`.
 
----
+
 ## Aside on Live Coding in Dorothy
 
 You will see that the real time sketches have this code at the bottom. This is a small adjustment in `Dorothy` that tells us we want it to check for updates to file as we are running, then incorporate any changes to the draw function without re-running the sketch.
@@ -92,7 +89,7 @@ if __name__ == '__main__':
     dot.start_livecode_loop(__main__)
 ```
 
----
+
 
 ## Activity 3 — Continuous generation 
 
@@ -106,7 +103,7 @@ You should see roughly **3 fps** on Apple Silicon depending on the chip. M2/M3/M
 
 **Try `num_inference_steps=4`** — about half the speed, noticeably better quality. This is your first speed/quality dial
 
----
+
 
 ## Activity 3b — Canvas as input (no webcam needed)
 
@@ -129,8 +126,6 @@ Open `week5-3-continuous-canvas.py`. An LFO drives an animated circle, styled wi
 - Stack multiple shapes in the layer for more complex inputs
 
 **Discuss:** the webcam grounds the model in a human body. What changes when the input is purely generative? Who (or what) is performing?
-
----
 
 ## Activity 4 — Mapping the denoise strength 
 
@@ -156,7 +151,6 @@ Sweep your mouse left-to-right slowly. Watch what happens:
 - Where do *you* find the most interesting territory? Many people end up preferring a narrow band around 0.55–0.7.
 - The model "screams" past 0.85, but it also loses connection to the input. There's a sweet spot.
 
----
 
 ## Activity 5 — Prompt switching and blending 
 
@@ -173,7 +167,7 @@ Press **1–5** to switch prompts. The blend takes about a second.
 
 **Discuss:** Do we still free control even at choppy latency?
 
----
+
 
 ## Activity 6 — Audio reactivity
 
@@ -191,7 +185,7 @@ Either play a music file through Dorothy or use the microphone
 - Use beats instead of onsets if you have a music file: switch to `start_file_stream("song.wav")` and use `dot.music.is_beat()`.
 - Stack with the keyboard prompt switching from Activity 5 — performer can override the audio-driven choice.
 
----
+
 
 ## Extension — Offline rendering to video
 
@@ -224,7 +218,7 @@ Expect roughly **2–5 seconds per frame** on Apple Silicon depending on chip an
 
 **Codec note:** `mp4v` is the safe default on macOS. Change to `avc1` for H.264 if you need to import into Final Cut or Premiere.
 
----
+
 
 ## Activity 7 — Feedback loop ("I am sitting in a model") 
 
@@ -240,7 +234,6 @@ Mouse-X is strength (left = subtle, right = wild). Mouse-Y is feedback amount (t
 **Discuss:** what does it mean that the camera is no longer the subject? 
 
 
----
 
 ## Wrap-up discussion 
 
